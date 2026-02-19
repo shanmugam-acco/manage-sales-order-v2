@@ -1,0 +1,30 @@
+{
+  "changeType": "addXML",
+  "reference": "customer.cus.sd.salesorderv2.manage",
+  "namespace": "apps/customer.cus.sd.salesorderv2.manage/changes/",
+  "projectId": "customer.cus.sd.salesorderv2.manage",
+  "packageName": "$TMP",
+  "moduleName": "customer/cus/sd/salesorderv2/manage/changes/fragments/CustomerInfo.fragment.xml",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "command": "addXML",
+    "sapui5Version": "1.120.0"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1748279770241_1157_addXML",
+  "content": {
+    "targetAggregation": "fields",
+    "index": 2,
+    "fragmentPath": "fragments/CustomerInfo.fragment.xml"
+  },
+  "texts": {},
+  "selector": {
+    "id": "cus.sd.salesorderv2.manage::SalesOrderManageObjectPage--fe::FormContainer::OrderData::FormElement::DataField::SoldToParty",
+    "idIsLocal": false
+  },
+  "dependentSelector": {},
+  "jsOnly": false,
+  "creation": "2025-05-26T17:16:33.059Z"
+}

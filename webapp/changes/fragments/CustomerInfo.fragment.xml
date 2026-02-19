@@ -1,0 +1,10 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition xmlns:core='sap.ui.core' xmlns='sap.m'>
+    <!--  add your xml here -->
+    <Button 
+        id="customer-info-btn-id" 
+        text="Customer Orders" 
+        visible="{= ${ui>/editMode} === 'Editable'}"
+        press=".extension.customer.cus.sd.salesorderv2.manage.ObjectExt.onCustomerInfoPress">
+    </Button>
+</core:FragmentDefinition>

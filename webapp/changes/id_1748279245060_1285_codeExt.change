@@ -1,0 +1,23 @@
+{
+  "changeType": "codeExt",
+  "reference": "customer.cus.sd.salesorderv2.manage",
+  "namespace": "apps/customer.cus.sd.salesorderv2.manage/changes/",
+  "projectId": "customer.cus.sd.salesorderv2.manage",
+  "moduleName": "customer/cus/sd/salesorderv2/manage/changes/coding/ObjectExt",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.120.0"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1748279245060_1285_codeExt",
+  "content": {
+    "codeRef": "coding/ObjectExt.js"
+  },
+  "texts": {},
+  "selector": {
+    "controllerName": "sap.fe.templates.ObjectPage.ObjectPageController"
+  },
+  "creation": "2025-05-26T17:07:43.758Z"
+}

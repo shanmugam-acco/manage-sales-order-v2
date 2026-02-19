@@ -1,0 +1,56 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition xmlns:core='sap.ui.core' xmlns="sap.ui.table" xmlns:m='sap.m'>
+
+    <m:Dialog 
+		id="customer-info-dialog-id" 
+		title="Customer Info"
+		resizable="true"
+		stretch="false">
+
+        <m:content>
+            <Table
+                id="customer-info-table-id"
+				rows="{path:'/SalesOrderManage'}"
+				selectionMode="None">
+				<columns>
+					<Column id="col1-id" width="10rem">
+						<m:Label id="lb1-id" text="Sales Order" wrapping="true" />
+						<template>
+							<m:Link id="txt1-id" text="{SalesOrder}" wrapping="false" press=".onSaleOrderPress" />
+						</template>
+					</Column>
+                    <Column id="col2-id" width="10rem">
+						<m:Label id="lb2-id" text="Sold To Party" wrapping="true" />
+						<template>
+							<m:Text id="txt2-id" text="{SoldToParty}" wrapping="true" />
+						</template>
+					</Column>
+                    <Column id="col3-id" width="10rem">
+						<m:Label id="lb3-id" text="Creation Date" wrapping="true" />
+						<template>
+							<m:Text id="txt3-id" text="{CreationDate}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column id="col4-id" width="10rem">
+						<m:Label id="lb4-id" text="PurchaseOrder By Customer" wrapping="true" />
+						<template>
+							<m:Text id="txt4-id" text="{PurchaseOrderByCustomer}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column id="col5-id" width="10rem">
+						<m:Label id="lb5-id" text="Created By User" wrapping="true" />
+						<template>
+							<m:Text id="txt5-id" text="{CreatedByUser}" wrapping="false" />
+						</template>
+					</Column>
+				</columns>
+			</Table>
+        </m:content>
+        
+        <m:endButton>
+            <m:Button id="close-btn-id" text="Close" type="Emphasized" press=".onCustomerCloseBtnPress"></m:Button>
+        </m:endButton>
+
+    </m:Dialog>
+
+</core:FragmentDefinition>

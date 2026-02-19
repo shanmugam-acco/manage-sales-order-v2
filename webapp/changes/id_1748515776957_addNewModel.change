@@ -1,0 +1,29 @@
+{
+  "fileName": "id_1748515776957_addNewModel",
+  "namespace": "apps/cus.sd.salesorderv2.manage/appVariants/customer.cus.sd.salesorderv2.manage/changes",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "creation": "2025-05-29T10:49:36.957Z",
+  "packageName": "$TMP",
+  "reference": "customer.cus.sd.salesorderv2.manage",
+  "support": {
+    "generator": "@sap-ux/adp-tooling"
+  },
+  "changeType": "appdescr_ui5_addNewModel",
+  "content": {
+    "dataSource": {
+      "customer.ZAPI_OTC_SALESDATA_BRF_O2": {
+        "uri": "/sap/opu/odata/sap/ZAPI_OTC_SALESDATA_BRF_O2/",
+        "type": "OData",
+        "settings": {
+          "odataVersion": "2.0"
+        }
+      }
+    },
+    "model": {
+      "customer.ZAPI_OTC_SALESDATA_BRF_O2": {
+        "dataSource": "customer.ZAPI_OTC_SALESDATA_BRF_O2"
+      }
+    }
+  }
+}
